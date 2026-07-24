@@ -1,0 +1,22 @@
+# Python cache and virtualenv
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local IDE/system noise
+.DS_Store
+Thumbs.db
+
+# Generated analytics artifacts
+outputs/*.png
+dashboard_board.png
+clean_data_for_dashboard.csv
+retail_supply_chain_data.csv
+
+# Sample datasets (generated locally, not pushed)
+datasets/
